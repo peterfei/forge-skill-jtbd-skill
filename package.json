@@ -1,0 +1,13 @@
+{
+  "name": "@forge-skill/jtbd-skill",
+  "version": "1.0.0",
+  "description": "JTBD（Jobs to Be Done） — forge-skill 锻造的结构化思维工具",
+  "main": "SKILL.md",
+  "skills": {
+    "name": "jtbd-skill",
+    "files": ["SKILL.md"]
+  },
+  "keywords": ["forge-skill", "skill", "methodology", "agent-skills", "thinking-tool"],
+  "license": "MIT",
+  "repository": "https://github.com/peterfei/forge-skill-jtbd-skill"
+}
